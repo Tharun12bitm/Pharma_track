@@ -1,0 +1,96 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "tests": [
+    {
+      "id": "TC01",
+      "name": "Model trains (Ridge) without error",
+      "status": "\u2705 PASS",
+      "detail": "Trained on 4800 rows"
+    },
+    {
+      "id": "TC02",
+      "name": "LR model returns numeric prediction",
+      "status": "\u2705 PASS",
+      "detail": "Predicted: 26.10 units"
+    },
+    {
+      "id": "TC03",
+      "name": "Stock-out alert fires when days_left \u2264 7",
+      "status": "\u2705 PASS",
+      "detail": "days_left=3, alert=True"
+    },
+    {
+      "id": "TC04",
+      "name": "Expiry risk alert fires when days_left < 60",
+      "status": "\u2705 PASS",
+      "detail": "days_left=45, expiry_risk=True"
+    },
+    {
+      "id": "TC05",
+      "name": "Haversine distance accuracy (1km diagonal offset)",
+      "status": "\u2705 PASS",
+      "detail": "Computed: 1.480 km"
+    },
+    {
+      "id": "TC06",
+      "name": "Geo-search 2km \u2014 no out-of-radius pharmacies returned",
+      "status": "\u2705 PASS",
+      "detail": "Found 5 pharmacies inside 2km"
+    },
+    {
+      "id": "TC07",
+      "name": "Fuzzy 'paracitamol' \u2192 'Paracetamol'",
+      "status": "\u2705 PASS",
+      "detail": "Match: 'Paracetamol' (score 81.81818181818181)"
+    },
+    {
+      "id": "TC08",
+      "name": "Fuzzy 'Insulinn' \u2192 'Insulin'",
+      "status": "\u2705 PASS",
+      "detail": "Match: 'Insulin (Nnd) 40IU/ml Injection' (score 84.0)"
+    },
+    {
+      "id": "TC09",
+      "name": "Fuzzy 'Amoxicillinn' \u2192 'Amoxicillin'",
+      "status": "\u2705 PASS",
+      "detail": "Match: 'Amoxicillin' (score 95.65217391304348)"
+    },
+    {
+      "id": "TC10",
+      "name": "Fuzzy 'metforminn' \u2192 'Metformin'",
+      "status": "\u2705 PASS",
+      "detail": "Match: 'Metformin' (score 84.21052631578947)"
+    },
+    {
+      "id": "TC11",
+      "name": "Brand \u2192 Generic salt mapping is correct",
+      "status": "\u2705 PASS",
+      "detail": "'Bio-AMO 300mg' \u2192 salt 'Amoxicillin'"
+    },
+    {
+      "id": "TC12",
+      "name": "Price alternatives sorted ascending",
+      "status": "\u2705 PASS",
+      "detail": "Prices: [2.1, 2.3, 2.4, 2.5, 2.5]..."
+    },
+    {
+      "id": "TC13",
+      "name": "Unknown brand returns empty result (no crash)",
+      "status": "\u2705 PASS",
+      "detail": "Zero rows returned for 'fakebrand99'"
+    },
+    {
+      "id": "TC14",
+      "name": "R-Tree + Haversine lookup < 100ms",
+      "status": "\u2705 PASS",
+      "detail": "Latency: 0.93 ms"
+    },
+    {
+      "id": "TC15",
+      "name": "Inventory math integrity (open-sales+restock=close)",
+      "status": "\u2705 PASS",
+      "detail": "All 200 sampled rows pass"
+    }
+  ]
+}

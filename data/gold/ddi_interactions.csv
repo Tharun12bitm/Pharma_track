@@ -1,0 +1,714 @@
+drug1,drug2,severity,description
+Trimethoprim,Methotrexate,Severe,Increased bone marrow suppression toxicity.
+Hydrochlorothiazide,Lithium,Severe,Diuretics reduce lithium clearance causing toxicity.
+Clopidogrel,Omeprazole,Moderate,Omeprazole may reduce the antiplatelet effect of clopidogrel.
+Spironolactone,Potassium Supplements,Contraindicated,Risk of fatal hyperkalemia (high potassium).
+Amoxicillin,Methotrexate,Moderate,Penicillins can decrease renal clearance of methotrexate.
+Iodinated Contrast,Metformin,Severe,Risk of lactic acidosis; pause metformin before imaging.
+Calcium Carbonate,Levothyroxine,Moderate,"Calcium binds to thyroxine, reducing absorption. Separate by 4 hours."
+Alcohol,Paracetamol,Severe,Increased risk of hepatotoxicity (liver damage).
+Atorvastatin,Clarithromycin,Severe,Increased risk of rhabdomyolysis (muscle breakdown).
+Potassium Supplements,Spironolactone,Contraindicated,Risk of fatal hyperkalemia (high potassium).
+Paracetamol,Alcohol,Severe,Increased risk of hepatotoxicity (liver damage).
+Methotrexate,Amoxicillin,Moderate,Penicillins can decrease renal clearance of methotrexate.
+Azithromycin,Amiodarone,Severe,Increased risk of QT prolongation and fatal arrhythmias.
+Ciprofloxacin,Theophylline,Moderate,Cipro inhibits theophylline metabolism leading to toxicity.
+Aspirin,Warfarin,Severe,High risk of gastrointestinal and intracranial bleeding.
+Beta Blockers,Insulin,Moderate,Can mask symptoms of hypoglycemia (low blood sugar).
+Amiodarone,Azithromycin,Severe,Increased risk of QT prolongation and fatal arrhythmias.
+Clarithromycin,Atorvastatin,Severe,Increased risk of rhabdomyolysis (muscle breakdown).
+Lithium,Hydrochlorothiazide,Severe,Diuretics reduce lithium clearance causing toxicity.
+Sildenafil,Nitrates,Contraindicated,Fatal drop in blood pressure.
+Omeprazole,Clopidogrel,Moderate,Omeprazole may reduce the antiplatelet effect of clopidogrel.
+Theophylline,Ciprofloxacin,Moderate,Cipro inhibits theophylline metabolism leading to toxicity.
+Nitrates,Sildenafil,Contraindicated,Fatal drop in blood pressure.
+Methotrexate,Trimethoprim,Severe,Increased bone marrow suppression toxicity.
+Warfarin,Aspirin,Severe,High risk of gastrointestinal and intracranial bleeding.
+Lisinopril,Ibuprofen,Moderate,Reduced antihypertensive effect and risk of kidney injury.
+Insulin,Beta Blockers,Moderate,Can mask symptoms of hypoglycemia (low blood sugar).
+Ibuprofen,Lisinopril,Moderate,Reduced antihypertensive effect and risk of kidney injury.
+Levothyroxine,Calcium Carbonate,Moderate,"Calcium binds to thyroxine, reducing absorption. Separate by 4 hours."
+Metformin,Iodinated Contrast,Severe,Risk of lactic acidosis; pause metformin before imaging.
+Atorvastatin,Metformin,Safe,No major clinical interaction documented.
+Metformin,Atorvastatin,Safe,No major clinical interaction documented.
+Paracetamol,Amoxicillin,Safe,No major clinical interaction documented.
+Amlodipine,Atorvastatin,Safe,No major clinical interaction documented.
+Cetirizine,Paracetamol,Safe,No major clinical interaction documented.
+Atorvastatin,Amlodipine,Safe,No major clinical interaction documented.
+Amoxicillin,Paracetamol,Safe,No major clinical interaction documented.
+Omeprazole,Paracetamol,Safe,No major clinical interaction documented.
+Paracetamol,Omeprazole,Safe,No major clinical interaction documented.
+Paracetamol,Cetirizine,Safe,No major clinical interaction documented.
+Insulin,Amlodipine,Safe,No major clinical interaction documented.
+Theophylline,Ibuprofen,Safe,No major clinical interaction documented.
+Pantoprazole,Beta Blockers,Safe,No major clinical interaction documented.
+Sildenafil,Theophylline,Mild,Monitor for minor additive side effects.
+Omeprazole,Ibuprofen,Safe,No major clinical interaction documented.
+Metformin,Pantoprazole,Safe,No major clinical interaction documented.
+Aspirin,Atorvastatin,Safe,No major clinical interaction documented.
+Nitrates,Clarithromycin,Safe,No major clinical interaction documented.
+Clopidogrel,Cetirizine,Safe,No major clinical interaction documented.
+Aspirin,Amiodarone,Safe,No major clinical interaction documented.
+Clopidogrel,Beta Blockers,Safe,No major clinical interaction documented.
+Sildenafil,Glimepiride,Safe,No major clinical interaction documented.
+Ibuprofen,Amlodipine,Safe,No major clinical interaction documented.
+Beta Blockers,Levothyroxine,Mild,Monitor for minor additive side effects.
+Insulin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Nitrates,Losartan,Safe,No major clinical interaction documented.
+Warfarin,Cetirizine,Safe,No major clinical interaction documented.
+Metformin,Amiodarone,Safe,No major clinical interaction documented.
+Theophylline,Spironolactone,Safe,No major clinical interaction documented.
+Sildenafil,Metformin,Safe,No major clinical interaction documented.
+Omeprazole,Amoxicillin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Nitrates,Safe,No major clinical interaction documented.
+Lisinopril,Warfarin,Safe,No major clinical interaction documented.
+Insulin,Spironolactone,Safe,No major clinical interaction documented.
+Azithromycin,Clarithromycin,Safe,No major clinical interaction documented.
+Atorvastatin,Cetirizine,Safe,No major clinical interaction documented.
+Azithromycin,Amlodipine,Safe,No major clinical interaction documented.
+Clarithromycin,Aspirin,Safe,No major clinical interaction documented.
+Warfarin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Lisinopril,Losartan,Safe,No major clinical interaction documented.
+Aspirin,Spironolactone,Safe,No major clinical interaction documented.
+Levothyroxine,Amlodipine,Safe,No major clinical interaction documented.
+Theophylline,Warfarin,Safe,No major clinical interaction documented.
+Warfarin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Omeprazole,Metformin,Safe,No major clinical interaction documented.
+Theophylline,Sildenafil,Mild,Monitor for minor additive side effects.
+Beta Blockers,Lisinopril,Mild,Monitor for minor additive side effects.
+Aspirin,Clopidogrel,Safe,No major clinical interaction documented.
+Insulin,Metformin,Safe,No major clinical interaction documented.
+Beta Blockers,Clarithromycin,Safe,No major clinical interaction documented.
+Warfarin,Losartan,Safe,No major clinical interaction documented.
+Calcium Carbonate,Amiodarone,Safe,No major clinical interaction documented.
+Insulin,Ibuprofen,Safe,No major clinical interaction documented.
+Sildenafil,Ciprofloxacin,Safe,No major clinical interaction documented.
+Pantoprazole,Insulin,Safe,No major clinical interaction documented.
+Clopidogrel,Glimepiride,Safe,No major clinical interaction documented.
+Ibuprofen,Warfarin,Safe,No major clinical interaction documented.
+Aspirin,Sildenafil,Safe,No major clinical interaction documented.
+Lisinopril,Cetirizine,Safe,No major clinical interaction documented.
+Spironolactone,Ibuprofen,Safe,No major clinical interaction documented.
+Levothyroxine,Aspirin,Safe,No major clinical interaction documented.
+Amiodarone,Insulin,Safe,No major clinical interaction documented.
+Amiodarone,Beta Blockers,Safe,No major clinical interaction documented.
+Spironolactone,Atorvastatin,Safe,No major clinical interaction documented.
+Levothyroxine,Paracetamol,Safe,No major clinical interaction documented.
+Ibuprofen,Sildenafil,Safe,No major clinical interaction documented.
+Sildenafil,Clarithromycin,Safe,No major clinical interaction documented.
+Theophylline,Nitrates,Safe,No major clinical interaction documented.
+Calcium Carbonate,Aspirin,Mild,Monitor for minor additive side effects.
+Theophylline,Glimepiride,Safe,No major clinical interaction documented.
+Azithromycin,Theophylline,Mild,Monitor for minor additive side effects.
+Ibuprofen,Calcium Carbonate,Safe,No major clinical interaction documented.
+Ibuprofen,Nitrates,Safe,No major clinical interaction documented.
+Levothyroxine,Amiodarone,Mild,Monitor for minor additive side effects.
+Beta Blockers,Amlodipine,Safe,No major clinical interaction documented.
+Glimepiride,Sildenafil,Mild,Monitor for minor additive side effects.
+Calcium Carbonate,Paracetamol,Safe,No major clinical interaction documented.
+Sildenafil,Losartan,Safe,No major clinical interaction documented.
+Ibuprofen,Amiodarone,Safe,No major clinical interaction documented.
+Clopidogrel,Lisinopril,Safe,No major clinical interaction documented.
+Lisinopril,Aspirin,Safe,No major clinical interaction documented.
+Glimepiride,Omeprazole,Safe,No major clinical interaction documented.
+Losartan,Pantoprazole,Safe,No major clinical interaction documented.
+Pantoprazole,Ciprofloxacin,Safe,No major clinical interaction documented.
+Losartan,Omeprazole,Safe,No major clinical interaction documented.
+Amiodarone,Paracetamol,Mild,Monitor for minor additive side effects.
+Omeprazole,Theophylline,Safe,No major clinical interaction documented.
+Amlodipine,Paracetamol,Safe,No major clinical interaction documented.
+Losartan,Warfarin,Safe,No major clinical interaction documented.
+Lisinopril,Sildenafil,Mild,Monitor for minor additive side effects.
+Metformin,Nitrates,Safe,No major clinical interaction documented.
+Lisinopril,Theophylline,Safe,No major clinical interaction documented.
+Beta Blockers,Warfarin,Safe,No major clinical interaction documented.
+Theophylline,Amlodipine,Safe,No major clinical interaction documented.
+Pantoprazole,Losartan,Safe,No major clinical interaction documented.
+Spironolactone,Beta Blockers,Mild,Monitor for minor additive side effects.
+Insulin,Glimepiride,Safe,No major clinical interaction documented.
+Beta Blockers,Pantoprazole,Safe,No major clinical interaction documented.
+Clopidogrel,Atorvastatin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Amiodarone,Safe,No major clinical interaction documented.
+Beta Blockers,Ibuprofen,Mild,Monitor for minor additive side effects.
+Glimepiride,Beta Blockers,Safe,No major clinical interaction documented.
+Cetirizine,Ciprofloxacin,Safe,No major clinical interaction documented.
+Atorvastatin,Glimepiride,Safe,No major clinical interaction documented.
+Levothyroxine,Omeprazole,Mild,Monitor for minor additive side effects.
+Amoxicillin,Losartan,Safe,No major clinical interaction documented.
+Insulin,Pantoprazole,Safe,No major clinical interaction documented.
+Theophylline,Cetirizine,Safe,No major clinical interaction documented.
+Glimepiride,Levothyroxine,Safe,No major clinical interaction documented.
+Losartan,Sildenafil,Mild,Monitor for minor additive side effects.
+Aspirin,Cetirizine,Safe,No major clinical interaction documented.
+Beta Blockers,Glimepiride,Safe,No major clinical interaction documented.
+Omeprazole,Amiodarone,Safe,No major clinical interaction documented.
+Ciprofloxacin,Beta Blockers,Safe,No major clinical interaction documented.
+Insulin,Cetirizine,Safe,No major clinical interaction documented.
+Beta Blockers,Atorvastatin,Safe,No major clinical interaction documented.
+Pantoprazole,Cetirizine,Safe,No major clinical interaction documented.
+Clarithromycin,Beta Blockers,Safe,No major clinical interaction documented.
+Ciprofloxacin,Insulin,Safe,No major clinical interaction documented.
+Clarithromycin,Warfarin,Safe,No major clinical interaction documented.
+Omeprazole,Nitrates,Safe,No major clinical interaction documented.
+Amoxicillin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Azithromycin,Warfarin,Safe,No major clinical interaction documented.
+Metformin,Omeprazole,Safe,No major clinical interaction documented.
+Cetirizine,Pantoprazole,Safe,No major clinical interaction documented.
+Nitrates,Lisinopril,Safe,No major clinical interaction documented.
+Glimepiride,Clopidogrel,Safe,No major clinical interaction documented.
+Clopidogrel,Calcium Carbonate,Safe,No major clinical interaction documented.
+Ibuprofen,Losartan,Safe,No major clinical interaction documented.
+Lisinopril,Glimepiride,Safe,No major clinical interaction documented.
+Ciprofloxacin,Glimepiride,Safe,No major clinical interaction documented.
+Beta Blockers,Paracetamol,Safe,No major clinical interaction documented.
+Warfarin,Levothyroxine,Mild,Monitor for minor additive side effects.
+Losartan,Clopidogrel,Safe,No major clinical interaction documented.
+Amoxicillin,Spironolactone,Safe,No major clinical interaction documented.
+Amlodipine,Ibuprofen,Safe,No major clinical interaction documented.
+Glimepiride,Atorvastatin,Safe,No major clinical interaction documented.
+Paracetamol,Metformin,Safe,No major clinical interaction documented.
+Levothyroxine,Azithromycin,Safe,No major clinical interaction documented.
+Glimepiride,Cetirizine,Safe,No major clinical interaction documented.
+Amiodarone,Theophylline,Safe,No major clinical interaction documented.
+Pantoprazole,Omeprazole,Safe,No major clinical interaction documented.
+Spironolactone,Nitrates,Safe,No major clinical interaction documented.
+Pantoprazole,Sildenafil,Safe,No major clinical interaction documented.
+Clopidogrel,Losartan,Safe,No major clinical interaction documented.
+Losartan,Levothyroxine,Safe,No major clinical interaction documented.
+Spironolactone,Omeprazole,Safe,No major clinical interaction documented.
+Calcium Carbonate,Clopidogrel,Safe,No major clinical interaction documented.
+Aspirin,Amoxicillin,Safe,No major clinical interaction documented.
+Metformin,Warfarin,Safe,No major clinical interaction documented.
+Insulin,Warfarin,Safe,No major clinical interaction documented.
+Atorvastatin,Azithromycin,Safe,No major clinical interaction documented.
+Glimepiride,Calcium Carbonate,Safe,No major clinical interaction documented.
+Levothyroxine,Warfarin,Mild,Monitor for minor additive side effects.
+Amoxicillin,Azithromycin,Safe,No major clinical interaction documented.
+Sildenafil,Atorvastatin,Safe,No major clinical interaction documented.
+Nitrates,Warfarin,Safe,No major clinical interaction documented.
+Insulin,Aspirin,Safe,No major clinical interaction documented.
+Cetirizine,Sildenafil,Safe,No major clinical interaction documented.
+Lisinopril,Clarithromycin,Safe,No major clinical interaction documented.
+Omeprazole,Lisinopril,Safe,No major clinical interaction documented.
+Pantoprazole,Amlodipine,Safe,No major clinical interaction documented.
+Losartan,Atorvastatin,Safe,No major clinical interaction documented.
+Losartan,Amoxicillin,Safe,No major clinical interaction documented.
+Atorvastatin,Lisinopril,Safe,No major clinical interaction documented.
+Insulin,Losartan,Safe,No major clinical interaction documented.
+Ciprofloxacin,Atorvastatin,Safe,No major clinical interaction documented.
+Metformin,Spironolactone,Safe,No major clinical interaction documented.
+Glimepiride,Lisinopril,Safe,No major clinical interaction documented.
+Ibuprofen,Pantoprazole,Safe,No major clinical interaction documented.
+Amoxicillin,Clopidogrel,Safe,No major clinical interaction documented.
+Azithromycin,Atorvastatin,Safe,No major clinical interaction documented.
+Nitrates,Theophylline,Safe,No major clinical interaction documented.
+Losartan,Paracetamol,Mild,Monitor for minor additive side effects.
+Warfarin,Spironolactone,Safe,No major clinical interaction documented.
+Ibuprofen,Atorvastatin,Safe,No major clinical interaction documented.
+Levothyroxine,Amoxicillin,Safe,No major clinical interaction documented.
+Ibuprofen,Aspirin,Safe,No major clinical interaction documented.
+Azithromycin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Glimepiride,Amoxicillin,Safe,No major clinical interaction documented.
+Losartan,Spironolactone,Safe,No major clinical interaction documented.
+Azithromycin,Pantoprazole,Safe,No major clinical interaction documented.
+Glimepiride,Warfarin,Safe,No major clinical interaction documented.
+Pantoprazole,Lisinopril,Safe,No major clinical interaction documented.
+Amiodarone,Lisinopril,Safe,No major clinical interaction documented.
+Spironolactone,Lisinopril,Safe,No major clinical interaction documented.
+Spironolactone,Insulin,Safe,No major clinical interaction documented.
+Lisinopril,Beta Blockers,Safe,No major clinical interaction documented.
+Aspirin,Beta Blockers,Safe,No major clinical interaction documented.
+Nitrates,Glimepiride,Safe,No major clinical interaction documented.
+Amlodipine,Amiodarone,Safe,No major clinical interaction documented.
+Losartan,Calcium Carbonate,Safe,No major clinical interaction documented.
+Sildenafil,Clopidogrel,Safe,No major clinical interaction documented.
+Levothyroxine,Ibuprofen,Safe,No major clinical interaction documented.
+Atorvastatin,Insulin,Safe,No major clinical interaction documented.
+Beta Blockers,Aspirin,Safe,No major clinical interaction documented.
+Glimepiride,Ibuprofen,Safe,No major clinical interaction documented.
+Azithromycin,Clopidogrel,Safe,No major clinical interaction documented.
+Nitrates,Metformin,Safe,No major clinical interaction documented.
+Glimepiride,Clarithromycin,Safe,No major clinical interaction documented.
+Losartan,Amlodipine,Mild,Monitor for minor additive side effects.
+Lisinopril,Levothyroxine,Safe,No major clinical interaction documented.
+Ibuprofen,Amoxicillin,Safe,No major clinical interaction documented.
+Aspirin,Amlodipine,Safe,No major clinical interaction documented.
+Amiodarone,Levothyroxine,Safe,No major clinical interaction documented.
+Losartan,Insulin,Safe,No major clinical interaction documented.
+Omeprazole,Amlodipine,Safe,No major clinical interaction documented.
+Lisinopril,Metformin,Safe,No major clinical interaction documented.
+Atorvastatin,Sildenafil,Safe,No major clinical interaction documented.
+Aspirin,Metformin,Safe,No major clinical interaction documented.
+Amiodarone,Metformin,Safe,No major clinical interaction documented.
+Beta Blockers,Nitrates,Safe,No major clinical interaction documented.
+Spironolactone,Amoxicillin,Safe,No major clinical interaction documented.
+Clarithromycin,Pantoprazole,Mild,Monitor for minor additive side effects.
+Clarithromycin,Spironolactone,Safe,No major clinical interaction documented.
+Atorvastatin,Pantoprazole,Safe,No major clinical interaction documented.
+Aspirin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Theophylline,Losartan,Safe,No major clinical interaction documented.
+Levothyroxine,Ciprofloxacin,Safe,No major clinical interaction documented.
+Amiodarone,Clopidogrel,Safe,No major clinical interaction documented.
+Levothyroxine,Lisinopril,Safe,No major clinical interaction documented.
+Cetirizine,Levothyroxine,Safe,No major clinical interaction documented.
+Ibuprofen,Azithromycin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Clarithromycin,Mild,Monitor for minor additive side effects.
+Aspirin,Losartan,Safe,No major clinical interaction documented.
+Amiodarone,Cetirizine,Safe,No major clinical interaction documented.
+Aspirin,Levothyroxine,Safe,No major clinical interaction documented.
+Atorvastatin,Spironolactone,Safe,No major clinical interaction documented.
+Theophylline,Metformin,Safe,No major clinical interaction documented.
+Spironolactone,Glimepiride,Safe,No major clinical interaction documented.
+Ibuprofen,Levothyroxine,Mild,Monitor for minor additive side effects.
+Beta Blockers,Calcium Carbonate,Safe,No major clinical interaction documented.
+Amoxicillin,Aspirin,Safe,No major clinical interaction documented.
+Omeprazole,Insulin,Safe,No major clinical interaction documented.
+Sildenafil,Amiodarone,Safe,No major clinical interaction documented.
+Clopidogrel,Clarithromycin,Safe,No major clinical interaction documented.
+Ibuprofen,Theophylline,Safe,No major clinical interaction documented.
+Atorvastatin,Ibuprofen,Safe,No major clinical interaction documented.
+Nitrates,Spironolactone,Mild,Monitor for minor additive side effects.
+Losartan,Nitrates,Safe,No major clinical interaction documented.
+Amiodarone,Pantoprazole,Safe,No major clinical interaction documented.
+Spironolactone,Metformin,Safe,No major clinical interaction documented.
+Spironolactone,Calcium Carbonate,Safe,No major clinical interaction documented.
+Cetirizine,Losartan,Safe,No major clinical interaction documented.
+Amlodipine,Amoxicillin,Safe,No major clinical interaction documented.
+Metformin,Clarithromycin,Safe,No major clinical interaction documented.
+Omeprazole,Spironolactone,Safe,No major clinical interaction documented.
+Lisinopril,Calcium Carbonate,Safe,No major clinical interaction documented.
+Calcium Carbonate,Warfarin,Safe,No major clinical interaction documented.
+Sildenafil,Calcium Carbonate,Safe,No major clinical interaction documented.
+Amlodipine,Metformin,Safe,No major clinical interaction documented.
+Pantoprazole,Clarithromycin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Cetirizine,Safe,No major clinical interaction documented.
+Nitrates,Beta Blockers,Safe,No major clinical interaction documented.
+Calcium Carbonate,Nitrates,Safe,No major clinical interaction documented.
+Glimepiride,Paracetamol,Safe,No major clinical interaction documented.
+Insulin,Paracetamol,Safe,No major clinical interaction documented.
+Spironolactone,Theophylline,Safe,No major clinical interaction documented.
+Paracetamol,Warfarin,Safe,No major clinical interaction documented.
+Omeprazole,Calcium Carbonate,Safe,No major clinical interaction documented.
+Losartan,Beta Blockers,Safe,No major clinical interaction documented.
+Nitrates,Ibuprofen,Safe,No major clinical interaction documented.
+Clopidogrel,Pantoprazole,Safe,No major clinical interaction documented.
+Amoxicillin,Metformin,Safe,No major clinical interaction documented.
+Metformin,Theophylline,Safe,No major clinical interaction documented.
+Spironolactone,Warfarin,Safe,No major clinical interaction documented.
+Warfarin,Atorvastatin,Safe,No major clinical interaction documented.
+Amoxicillin,Omeprazole,Safe,No major clinical interaction documented.
+Amlodipine,Sildenafil,Safe,No major clinical interaction documented.
+Clarithromycin,Insulin,Safe,No major clinical interaction documented.
+Insulin,Atorvastatin,Safe,No major clinical interaction documented.
+Sildenafil,Lisinopril,Safe,No major clinical interaction documented.
+Ibuprofen,Beta Blockers,Mild,Monitor for minor additive side effects.
+Amoxicillin,Sildenafil,Safe,No major clinical interaction documented.
+Azithromycin,Lisinopril,Safe,No major clinical interaction documented.
+Amoxicillin,Ibuprofen,Safe,No major clinical interaction documented.
+Calcium Carbonate,Cetirizine,Safe,No major clinical interaction documented.
+Metformin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Calcium Carbonate,Azithromycin,Mild,Monitor for minor additive side effects.
+Beta Blockers,Theophylline,Safe,No major clinical interaction documented.
+Amiodarone,Ciprofloxacin,Safe,No major clinical interaction documented.
+Nitrates,Amiodarone,Safe,No major clinical interaction documented.
+Cetirizine,Lisinopril,Safe,No major clinical interaction documented.
+Paracetamol,Spironolactone,Safe,No major clinical interaction documented.
+Metformin,Aspirin,Safe,No major clinical interaction documented.
+Paracetamol,Glimepiride,Safe,No major clinical interaction documented.
+Pantoprazole,Spironolactone,Safe,No major clinical interaction documented.
+Pantoprazole,Warfarin,Safe,No major clinical interaction documented.
+Amiodarone,Calcium Carbonate,Safe,No major clinical interaction documented.
+Amoxicillin,Theophylline,Safe,No major clinical interaction documented.
+Metformin,Sildenafil,Safe,No major clinical interaction documented.
+Nitrates,Aspirin,Safe,No major clinical interaction documented.
+Amlodipine,Glimepiride,Safe,No major clinical interaction documented.
+Paracetamol,Amiodarone,Safe,No major clinical interaction documented.
+Calcium Carbonate,Losartan,Safe,No major clinical interaction documented.
+Nitrates,Amlodipine,Safe,No major clinical interaction documented.
+Theophylline,Calcium Carbonate,Mild,Monitor for minor additive side effects.
+Nitrates,Omeprazole,Safe,No major clinical interaction documented.
+Clarithromycin,Sildenafil,Safe,No major clinical interaction documented.
+Clarithromycin,Ibuprofen,Safe,No major clinical interaction documented.
+Azithromycin,Ibuprofen,Safe,No major clinical interaction documented.
+Ciprofloxacin,Pantoprazole,Safe,No major clinical interaction documented.
+Amoxicillin,Amlodipine,Safe,No major clinical interaction documented.
+Cetirizine,Atorvastatin,Safe,No major clinical interaction documented.
+Nitrates,Azithromycin,Safe,No major clinical interaction documented.
+Paracetamol,Aspirin,Safe,No major clinical interaction documented.
+Amlodipine,Levothyroxine,Safe,No major clinical interaction documented.
+Cetirizine,Nitrates,Safe,No major clinical interaction documented.
+Warfarin,Sildenafil,Safe,No major clinical interaction documented.
+Sildenafil,Azithromycin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Lisinopril,Safe,No major clinical interaction documented.
+Theophylline,Amoxicillin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Aspirin,Mild,Monitor for minor additive side effects.
+Insulin,Sildenafil,Safe,No major clinical interaction documented.
+Paracetamol,Atorvastatin,Mild,Monitor for minor additive side effects.
+Amlodipine,Omeprazole,Safe,No major clinical interaction documented.
+Sildenafil,Levothyroxine,Mild,Monitor for minor additive side effects.
+Lisinopril,Pantoprazole,Safe,No major clinical interaction documented.
+Theophylline,Azithromycin,Mild,Monitor for minor additive side effects.
+Azithromycin,Omeprazole,Safe,No major clinical interaction documented.
+Theophylline,Omeprazole,Safe,No major clinical interaction documented.
+Metformin,Losartan,Safe,No major clinical interaction documented.
+Insulin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Atorvastatin,Theophylline,Safe,No major clinical interaction documented.
+Metformin,Insulin,Safe,No major clinical interaction documented.
+Levothyroxine,Clarithromycin,Safe,No major clinical interaction documented.
+Levothyroxine,Pantoprazole,Safe,No major clinical interaction documented.
+Spironolactone,Amiodarone,Safe,No major clinical interaction documented.
+Calcium Carbonate,Glimepiride,Safe,No major clinical interaction documented.
+Ibuprofen,Metformin,Safe,No major clinical interaction documented.
+Glimepiride,Amiodarone,Safe,No major clinical interaction documented.
+Glimepiride,Theophylline,Safe,No major clinical interaction documented.
+Pantoprazole,Clopidogrel,Safe,No major clinical interaction documented.
+Clopidogrel,Ibuprofen,Safe,No major clinical interaction documented.
+Spironolactone,Sildenafil,Safe,No major clinical interaction documented.
+Omeprazole,Levothyroxine,Safe,No major clinical interaction documented.
+Theophylline,Atorvastatin,Safe,No major clinical interaction documented.
+Clarithromycin,Paracetamol,Safe,No major clinical interaction documented.
+Azithromycin,Sildenafil,Safe,No major clinical interaction documented.
+Beta Blockers,Amiodarone,Safe,No major clinical interaction documented.
+Theophylline,Pantoprazole,Safe,No major clinical interaction documented.
+Clopidogrel,Amoxicillin,Safe,No major clinical interaction documented.
+Pantoprazole,Metformin,Safe,No major clinical interaction documented.
+Theophylline,Beta Blockers,Safe,No major clinical interaction documented.
+Clarithromycin,Azithromycin,Safe,No major clinical interaction documented.
+Levothyroxine,Metformin,Safe,No major clinical interaction documented.
+Sildenafil,Paracetamol,Safe,No major clinical interaction documented.
+Spironolactone,Pantoprazole,Safe,No major clinical interaction documented.
+Beta Blockers,Metformin,Safe,No major clinical interaction documented.
+Levothyroxine,Cetirizine,Safe,No major clinical interaction documented.
+Amiodarone,Spironolactone,Safe,No major clinical interaction documented.
+Amiodarone,Omeprazole,Safe,No major clinical interaction documented.
+Beta Blockers,Clopidogrel,Safe,No major clinical interaction documented.
+Amiodarone,Losartan,Safe,No major clinical interaction documented.
+Clopidogrel,Nitrates,Safe,No major clinical interaction documented.
+Amlodipine,Warfarin,Safe,No major clinical interaction documented.
+Warfarin,Clarithromycin,Safe,No major clinical interaction documented.
+Levothyroxine,Beta Blockers,Safe,No major clinical interaction documented.
+Sildenafil,Amlodipine,Safe,No major clinical interaction documented.
+Ibuprofen,Glimepiride,Safe,No major clinical interaction documented.
+Cetirizine,Warfarin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Amlodipine,Safe,No major clinical interaction documented.
+Clopidogrel,Amlodipine,Safe,No major clinical interaction documented.
+Amlodipine,Beta Blockers,Mild,Monitor for minor additive side effects.
+Pantoprazole,Calcium Carbonate,Safe,No major clinical interaction documented.
+Theophylline,Lisinopril,Safe,No major clinical interaction documented.
+Nitrates,Atorvastatin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Metformin,Safe,No major clinical interaction documented.
+Lisinopril,Spironolactone,Safe,No major clinical interaction documented.
+Sildenafil,Aspirin,Safe,No major clinical interaction documented.
+Amlodipine,Pantoprazole,Safe,No major clinical interaction documented.
+Amoxicillin,Nitrates,Mild,Monitor for minor additive side effects.
+Beta Blockers,Sildenafil,Safe,No major clinical interaction documented.
+Amoxicillin,Pantoprazole,Safe,No major clinical interaction documented.
+Amlodipine,Cetirizine,Safe,No major clinical interaction documented.
+Aspirin,Lisinopril,Safe,No major clinical interaction documented.
+Levothyroxine,Sildenafil,Safe,No major clinical interaction documented.
+Ciprofloxacin,Clopidogrel,Safe,No major clinical interaction documented.
+Levothyroxine,Insulin,Safe,No major clinical interaction documented.
+Amiodarone,Nitrates,Mild,Monitor for minor additive side effects.
+Nitrates,Ciprofloxacin,Safe,No major clinical interaction documented.
+Aspirin,Omeprazole,Safe,No major clinical interaction documented.
+Pantoprazole,Ibuprofen,Safe,No major clinical interaction documented.
+Paracetamol,Calcium Carbonate,Safe,No major clinical interaction documented.
+Insulin,Theophylline,Safe,No major clinical interaction documented.
+Pantoprazole,Nitrates,Safe,No major clinical interaction documented.
+Amoxicillin,Cetirizine,Mild,Monitor for minor additive side effects.
+Clarithromycin,Lisinopril,Safe,No major clinical interaction documented.
+Metformin,Glimepiride,Safe,No major clinical interaction documented.
+Cetirizine,Insulin,Safe,No major clinical interaction documented.
+Sildenafil,Amoxicillin,Safe,No major clinical interaction documented.
+Glimepiride,Amlodipine,Safe,No major clinical interaction documented.
+Amoxicillin,Calcium Carbonate,Mild,Monitor for minor additive side effects.
+Ciprofloxacin,Amlodipine,Safe,No major clinical interaction documented.
+Warfarin,Omeprazole,Safe,No major clinical interaction documented.
+Warfarin,Glimepiride,Safe,No major clinical interaction documented.
+Amiodarone,Clarithromycin,Safe,No major clinical interaction documented.
+Glimepiride,Insulin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Amoxicillin,Safe,No major clinical interaction documented.
+Glimepiride,Nitrates,Safe,No major clinical interaction documented.
+Cetirizine,Beta Blockers,Safe,No major clinical interaction documented.
+Clarithromycin,Nitrates,Safe,No major clinical interaction documented.
+Ciprofloxacin,Omeprazole,Safe,No major clinical interaction documented.
+Lisinopril,Amoxicillin,Safe,No major clinical interaction documented.
+Omeprazole,Warfarin,Safe,No major clinical interaction documented.
+Amlodipine,Clopidogrel,Safe,No major clinical interaction documented.
+Aspirin,Theophylline,Safe,No major clinical interaction documented.
+Metformin,Clopidogrel,Safe,No major clinical interaction documented.
+Pantoprazole,Azithromycin,Safe,No major clinical interaction documented.
+Amoxicillin,Glimepiride,Safe,No major clinical interaction documented.
+Atorvastatin,Warfarin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Theophylline,Safe,No major clinical interaction documented.
+Paracetamol,Ibuprofen,Mild,Monitor for minor additive side effects.
+Theophylline,Clopidogrel,Safe,No major clinical interaction documented.
+Atorvastatin,Omeprazole,Safe,No major clinical interaction documented.
+Lisinopril,Nitrates,Safe,No major clinical interaction documented.
+Beta Blockers,Omeprazole,Safe,No major clinical interaction documented.
+Glimepiride,Losartan,Safe,No major clinical interaction documented.
+Amlodipine,Insulin,Safe,No major clinical interaction documented.
+Spironolactone,Levothyroxine,Safe,No major clinical interaction documented.
+Aspirin,Azithromycin,Safe,No major clinical interaction documented.
+Clarithromycin,Levothyroxine,Safe,No major clinical interaction documented.
+Paracetamol,Clopidogrel,Safe,No major clinical interaction documented.
+Azithromycin,Levothyroxine,Safe,No major clinical interaction documented.
+Clopidogrel,Azithromycin,Mild,Monitor for minor additive side effects.
+Theophylline,Levothyroxine,Safe,No major clinical interaction documented.
+Ibuprofen,Clopidogrel,Safe,No major clinical interaction documented.
+Sildenafil,Pantoprazole,Safe,No major clinical interaction documented.
+Ibuprofen,Spironolactone,Safe,No major clinical interaction documented.
+Sildenafil,Omeprazole,Safe,No major clinical interaction documented.
+Azithromycin,Losartan,Safe,No major clinical interaction documented.
+Ciprofloxacin,Azithromycin,Safe,No major clinical interaction documented.
+Aspirin,Ciprofloxacin,Mild,Monitor for minor additive side effects.
+Atorvastatin,Paracetamol,Safe,No major clinical interaction documented.
+Ciprofloxacin,Spironolactone,Mild,Monitor for minor additive side effects.
+Calcium Carbonate,Ciprofloxacin,Safe,No major clinical interaction documented.
+Amlodipine,Azithromycin,Safe,No major clinical interaction documented.
+Nitrates,Cetirizine,Safe,No major clinical interaction documented.
+Amlodipine,Clarithromycin,Safe,No major clinical interaction documented.
+Spironolactone,Clarithromycin,Safe,No major clinical interaction documented.
+Omeprazole,Beta Blockers,Safe,No major clinical interaction documented.
+Paracetamol,Nitrates,Safe,No major clinical interaction documented.
+Metformin,Paracetamol,Mild,Monitor for minor additive side effects.
+Omeprazole,Clarithromycin,Safe,No major clinical interaction documented.
+Spironolactone,Azithromycin,Safe,No major clinical interaction documented.
+Atorvastatin,Beta Blockers,Safe,No major clinical interaction documented.
+Aspirin,Paracetamol,Safe,No major clinical interaction documented.
+Sildenafil,Warfarin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Clarithromycin,Amlodipine,Mild,Monitor for minor additive side effects.
+Levothyroxine,Glimepiride,Mild,Monitor for minor additive side effects.
+Ciprofloxacin,Metformin,Safe,No major clinical interaction documented.
+Amlodipine,Ciprofloxacin,Safe,No major clinical interaction documented.
+Aspirin,Ibuprofen,Safe,No major clinical interaction documented.
+Metformin,Lisinopril,Safe,No major clinical interaction documented.
+Clopidogrel,Insulin,Safe,No major clinical interaction documented.
+Clopidogrel,Spironolactone,Safe,No major clinical interaction documented.
+Metformin,Ibuprofen,Safe,No major clinical interaction documented.
+Spironolactone,Clopidogrel,Mild,Monitor for minor additive side effects.
+Amiodarone,Glimepiride,Safe,No major clinical interaction documented.
+Omeprazole,Losartan,Safe,No major clinical interaction documented.
+Spironolactone,Aspirin,Safe,No major clinical interaction documented.
+Losartan,Theophylline,Safe,No major clinical interaction documented.
+Amoxicillin,Clarithromycin,Safe,No major clinical interaction documented.
+Theophylline,Insulin,Safe,No major clinical interaction documented.
+Atorvastatin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Amoxicillin,Levothyroxine,Safe,No major clinical interaction documented.
+Azithromycin,Amoxicillin,Safe,No major clinical interaction documented.
+Amlodipine,Nitrates,Safe,No major clinical interaction documented.
+Spironolactone,Cetirizine,Safe,No major clinical interaction documented.
+Levothyroxine,Atorvastatin,Safe,No major clinical interaction documented.
+Losartan,Amiodarone,Safe,No major clinical interaction documented.
+Clopidogrel,Warfarin,Safe,No major clinical interaction documented.
+Paracetamol,Insulin,Safe,No major clinical interaction documented.
+Warfarin,Nitrates,Safe,No major clinical interaction documented.
+Clarithromycin,Calcium Carbonate,Safe,No major clinical interaction documented.
+Aspirin,Insulin,Safe,No major clinical interaction documented.
+Amiodarone,Amlodipine,Safe,No major clinical interaction documented.
+Levothyroxine,Nitrates,Safe,No major clinical interaction documented.
+Losartan,Ciprofloxacin,Mild,Monitor for minor additive side effects.
+Lisinopril,Insulin,Safe,No major clinical interaction documented.
+Clarithromycin,Metformin,Mild,Monitor for minor additive side effects.
+Glimepiride,Aspirin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Omeprazole,Safe,No major clinical interaction documented.
+Calcium Carbonate,Pantoprazole,Safe,No major clinical interaction documented.
+Insulin,Levothyroxine,Safe,No major clinical interaction documented.
+Clarithromycin,Amiodarone,Safe,No major clinical interaction documented.
+Insulin,Omeprazole,Safe,No major clinical interaction documented.
+Sildenafil,Insulin,Safe,No major clinical interaction documented.
+Nitrates,Insulin,Safe,No major clinical interaction documented.
+Amoxicillin,Warfarin,Safe,No major clinical interaction documented.
+Warfarin,Beta Blockers,Safe,No major clinical interaction documented.
+Spironolactone,Ciprofloxacin,Safe,No major clinical interaction documented.
+Beta Blockers,Cetirizine,Safe,No major clinical interaction documented.
+Amiodarone,Warfarin,Safe,No major clinical interaction documented.
+Ibuprofen,Insulin,Safe,No major clinical interaction documented.
+Ibuprofen,Cetirizine,Safe,No major clinical interaction documented.
+Clarithromycin,Glimepiride,Safe,No major clinical interaction documented.
+Clarithromycin,Theophylline,Safe,No major clinical interaction documented.
+Losartan,Cetirizine,Safe,No major clinical interaction documented.
+Beta Blockers,Losartan,Safe,No major clinical interaction documented.
+Ciprofloxacin,Amoxicillin,Safe,No major clinical interaction documented.
+Amiodarone,Atorvastatin,Safe,No major clinical interaction documented.
+Clopidogrel,Amiodarone,Safe,No major clinical interaction documented.
+Cetirizine,Metformin,Safe,No major clinical interaction documented.
+Losartan,Lisinopril,Safe,No major clinical interaction documented.
+Cetirizine,Theophylline,Safe,No major clinical interaction documented.
+Losartan,Aspirin,Safe,No major clinical interaction documented.
+Losartan,Clarithromycin,Safe,No major clinical interaction documented.
+Clopidogrel,Aspirin,Safe,No major clinical interaction documented.
+Glimepiride,Spironolactone,Safe,No major clinical interaction documented.
+Nitrates,Amoxicillin,Safe,No major clinical interaction documented.
+Levothyroxine,Clopidogrel,Safe,No major clinical interaction documented.
+Calcium Carbonate,Insulin,Safe,No major clinical interaction documented.
+Ibuprofen,Paracetamol,Safe,No major clinical interaction documented.
+Glimepiride,Azithromycin,Safe,No major clinical interaction documented.
+Theophylline,Paracetamol,Mild,Monitor for minor additive side effects.
+Cetirizine,Clarithromycin,Safe,No major clinical interaction documented.
+Metformin,Azithromycin,Safe,No major clinical interaction documented.
+Beta Blockers,Ciprofloxacin,Safe,No major clinical interaction documented.
+Insulin,Amiodarone,Safe,No major clinical interaction documented.
+Clarithromycin,Omeprazole,Safe,No major clinical interaction documented.
+Amoxicillin,Lisinopril,Safe,No major clinical interaction documented.
+Theophylline,Amiodarone,Safe,No major clinical interaction documented.
+Cetirizine,Omeprazole,Safe,No major clinical interaction documented.
+Metformin,Amoxicillin,Safe,No major clinical interaction documented.
+Metformin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Aspirin,Pantoprazole,Safe,No major clinical interaction documented.
+Ciprofloxacin,Ibuprofen,Mild,Monitor for minor additive side effects.
+Lisinopril,Azithromycin,Safe,No major clinical interaction documented.
+Lisinopril,Amiodarone,Mild,Monitor for minor additive side effects.
+Warfarin,Amlodipine,Safe,No major clinical interaction documented.
+Atorvastatin,Losartan,Safe,No major clinical interaction documented.
+Insulin,Nitrates,Safe,No major clinical interaction documented.
+Glimepiride,Ciprofloxacin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Levothyroxine,Safe,No major clinical interaction documented.
+Pantoprazole,Theophylline,Safe,No major clinical interaction documented.
+Clopidogrel,Metformin,Safe,No major clinical interaction documented.
+Pantoprazole,Atorvastatin,Safe,No major clinical interaction documented.
+Clarithromycin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Aspirin,Clarithromycin,Safe,No major clinical interaction documented.
+Warfarin,Amiodarone,Mild,Monitor for minor additive side effects.
+Insulin,Clarithromycin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Losartan,Safe,No major clinical interaction documented.
+Pantoprazole,Glimepiride,Mild,Monitor for minor additive side effects.
+Lisinopril,Ciprofloxacin,Safe,No major clinical interaction documented.
+Cetirizine,Ibuprofen,Safe,No major clinical interaction documented.
+Warfarin,Insulin,Safe,No major clinical interaction documented.
+Azithromycin,Nitrates,Safe,No major clinical interaction documented.
+Amiodarone,Ibuprofen,Safe,No major clinical interaction documented.
+Nitrates,Pantoprazole,Safe,No major clinical interaction documented.
+Warfarin,Metformin,Safe,No major clinical interaction documented.
+Nitrates,Paracetamol,Safe,No major clinical interaction documented.
+Atorvastatin,Levothyroxine,Mild,Monitor for minor additive side effects.
+Azithromycin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Paracetamol,Beta Blockers,Safe,No major clinical interaction documented.
+Sildenafil,Cetirizine,Mild,Monitor for minor additive side effects.
+Amlodipine,Calcium Carbonate,Safe,No major clinical interaction documented.
+Cetirizine,Azithromycin,Safe,No major clinical interaction documented.
+Atorvastatin,Amoxicillin,Safe,No major clinical interaction documented.
+Ciprofloxacin,Sildenafil,Safe,No major clinical interaction documented.
+Metformin,Beta Blockers,Safe,No major clinical interaction documented.
+Omeprazole,Glimepiride,Safe,No major clinical interaction documented.
+Amlodipine,Losartan,Safe,No major clinical interaction documented.
+Warfarin,Lisinopril,Safe,No major clinical interaction documented.
+Clarithromycin,Losartan,Safe,No major clinical interaction documented.
+Calcium Carbonate,Atorvastatin,Safe,No major clinical interaction documented.
+Insulin,Amoxicillin,Safe,No major clinical interaction documented.
+Clopidogrel,Theophylline,Safe,No major clinical interaction documented.
+Cetirizine,Glimepiride,Safe,No major clinical interaction documented.
+Atorvastatin,Aspirin,Mild,Monitor for minor additive side effects.
+Spironolactone,Paracetamol,Safe,No major clinical interaction documented.
+Pantoprazole,Paracetamol,Safe,No major clinical interaction documented.
+Paracetamol,Pantoprazole,Safe,No major clinical interaction documented.
+Azithromycin,Aspirin,Safe,No major clinical interaction documented.
+Azithromycin,Cetirizine,Safe,No major clinical interaction documented.
+Paracetamol,Sildenafil,Safe,No major clinical interaction documented.
+Clopidogrel,Levothyroxine,Safe,No major clinical interaction documented.
+Omeprazole,Sildenafil,Safe,No major clinical interaction documented.
+Levothyroxine,Losartan,Safe,No major clinical interaction documented.
+Lisinopril,Clopidogrel,Safe,No major clinical interaction documented.
+Sildenafil,Beta Blockers,Safe,No major clinical interaction documented.
+Paracetamol,Amlodipine,Safe,No major clinical interaction documented.
+Azithromycin,Metformin,Safe,No major clinical interaction documented.
+Metformin,Cetirizine,Mild,Monitor for minor additive side effects.
+Warfarin,Ibuprofen,Safe,No major clinical interaction documented.
+Amiodarone,Aspirin,Safe,No major clinical interaction documented.
+Atorvastatin,Nitrates,Safe,No major clinical interaction documented.
+Atorvastatin,Amiodarone,Mild,Monitor for minor additive side effects.
+Amoxicillin,Amiodarone,Safe,No major clinical interaction documented.
+Azithromycin,Glimepiride,Mild,Monitor for minor additive side effects.
+Ibuprofen,Clarithromycin,Safe,No major clinical interaction documented.
+Warfarin,Clopidogrel,Safe,No major clinical interaction documented.
+Amlodipine,Theophylline,Safe,No major clinical interaction documented.
+Glimepiride,Pantoprazole,Safe,No major clinical interaction documented.
+Ciprofloxacin,Paracetamol,Safe,No major clinical interaction documented.
+Beta Blockers,Azithromycin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Ibuprofen,Safe,No major clinical interaction documented.
+Paracetamol,Lisinopril,Safe,No major clinical interaction documented.
+Pantoprazole,Amiodarone,Safe,No major clinical interaction documented.
+Pantoprazole,Amoxicillin,Mild,Monitor for minor additive side effects.
+Aspirin,Nitrates,Safe,No major clinical interaction documented.
+Omeprazole,Azithromycin,Safe,No major clinical interaction documented.
+Insulin,Clopidogrel,Mild,Monitor for minor additive side effects.
+Calcium Carbonate,Spironolactone,Safe,No major clinical interaction documented.
+Beta Blockers,Spironolactone,Safe,No major clinical interaction documented.
+Insulin,Lisinopril,Safe,No major clinical interaction documented.
+Omeprazole,Cetirizine,Safe,No major clinical interaction documented.
+Azithromycin,Beta Blockers,Safe,No major clinical interaction documented.
+Levothyroxine,Theophylline,Safe,No major clinical interaction documented.
+Clopidogrel,Ciprofloxacin,Safe,No major clinical interaction documented.
+Omeprazole,Aspirin,Safe,No major clinical interaction documented.
+Glimepiride,Metformin,Mild,Monitor for minor additive side effects.
+Cetirizine,Aspirin,Safe,No major clinical interaction documented.
+Paracetamol,Losartan,Safe,No major clinical interaction documented.
+Lisinopril,Amlodipine,Safe,No major clinical interaction documented.
+Paracetamol,Levothyroxine,Safe,No major clinical interaction documented.
+Lisinopril,Atorvastatin,Safe,No major clinical interaction documented.
+Nitrates,Levothyroxine,Safe,No major clinical interaction documented.
+Azithromycin,Spironolactone,Safe,No major clinical interaction documented.
+Amlodipine,Aspirin,Safe,No major clinical interaction documented.
+Beta Blockers,Amoxicillin,Safe,No major clinical interaction documented.
+Paracetamol,Theophylline,Safe,No major clinical interaction documented.
+Amoxicillin,Beta Blockers,Safe,No major clinical interaction documented.
+Amlodipine,Lisinopril,Mild,Monitor for minor additive side effects.
+Azithromycin,Insulin,Safe,No major clinical interaction documented.
+Ibuprofen,Ciprofloxacin,Safe,No major clinical interaction documented.
+Ibuprofen,Omeprazole,Safe,No major clinical interaction documented.
+Amlodipine,Spironolactone,Safe,No major clinical interaction documented.
+Warfarin,Theophylline,Safe,No major clinical interaction documented.
+Clopidogrel,Paracetamol,Safe,No major clinical interaction documented.
+Warfarin,Amoxicillin,Mild,Monitor for minor additive side effects.
+Amiodarone,Sildenafil,Safe,No major clinical interaction documented.
+Warfarin,Paracetamol,Safe,No major clinical interaction documented.
+Ciprofloxacin,Clarithromycin,Safe,No major clinical interaction documented.
+Atorvastatin,Ciprofloxacin,Safe,No major clinical interaction documented.
+Sildenafil,Spironolactone,Safe,No major clinical interaction documented.
+Insulin,Azithromycin,Safe,No major clinical interaction documented.
+Amoxicillin,Atorvastatin,Safe,No major clinical interaction documented.
+Losartan,Glimepiride,Safe,No major clinical interaction documented.
+Pantoprazole,Levothyroxine,Safe,No major clinical interaction documented.
+Losartan,Ibuprofen,Mild,Monitor for minor additive side effects.
+Lisinopril,Omeprazole,Safe,No major clinical interaction documented.
+Cetirizine,Amlodipine,Safe,No major clinical interaction documented.
+Pantoprazole,Aspirin,Safe,No major clinical interaction documented.
+Cetirizine,Amiodarone,Safe,No major clinical interaction documented.
+Metformin,Levothyroxine,Safe,No major clinical interaction documented.
+Warfarin,Pantoprazole,Safe,No major clinical interaction documented.
+Spironolactone,Amlodipine,Safe,No major clinical interaction documented.
+Lisinopril,Paracetamol,Safe,No major clinical interaction documented.
+Levothyroxine,Spironolactone,Safe,No major clinical interaction documented.
+Ciprofloxacin,Warfarin,Safe,No major clinical interaction documented.
+Cetirizine,Spironolactone,Safe,No major clinical interaction documented.
+Clarithromycin,Clopidogrel,Safe,No major clinical interaction documented.
+Omeprazole,Ciprofloxacin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Sildenafil,Safe,No major clinical interaction documented.
+Cetirizine,Calcium Carbonate,Mild,Monitor for minor additive side effects.
+Clarithromycin,Amoxicillin,Safe,No major clinical interaction documented.
+Nitrates,Calcium Carbonate,Safe,No major clinical interaction documented.
+Omeprazole,Atorvastatin,Safe,No major clinical interaction documented.
+Atorvastatin,Clopidogrel,Safe,No major clinical interaction documented.
+Theophylline,Aspirin,Safe,No major clinical interaction documented.
+Aspirin,Glimepiride,Safe,No major clinical interaction documented.
+Clopidogrel,Sildenafil,Safe,No major clinical interaction documented.
+Cetirizine,Clopidogrel,Safe,No major clinical interaction documented.
+Amiodarone,Amoxicillin,Safe,No major clinical interaction documented.
+Sildenafil,Ibuprofen,Safe,No major clinical interaction documented.
+Clarithromycin,Cetirizine,Safe,No major clinical interaction documented.
+Warfarin,Azithromycin,Safe,No major clinical interaction documented.
+Nitrates,Clopidogrel,Safe,No major clinical interaction documented.
+Paracetamol,Ciprofloxacin,Safe,No major clinical interaction documented.
+Losartan,Azithromycin,Safe,No major clinical interaction documented.
+Paracetamol,Azithromycin,Mild,Monitor for minor additive side effects.
+Calcium Carbonate,Beta Blockers,Safe,No major clinical interaction documented.
+Cetirizine,Amoxicillin,Safe,No major clinical interaction documented.
+Calcium Carbonate,Lisinopril,Safe,No major clinical interaction documented.
+Amoxicillin,Insulin,Safe,No major clinical interaction documented.
+Spironolactone,Losartan,Safe,No major clinical interaction documented.
+Losartan,Metformin,Safe,No major clinical interaction documented.
+Azithromycin,Paracetamol,Safe,No major clinical interaction documented.
+Paracetamol,Clarithromycin,Safe,No major clinical interaction documented.
+Metformin,Amlodipine,Safe,No major clinical interaction documented.
+Omeprazole,Pantoprazole,Safe,No major clinical interaction documented.

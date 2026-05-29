@@ -1,0 +1,114 @@
+scenario_id,condition,drug_name,severity,patient_type,city,is_chronic,is_emergency
+SC_001,Fever,Paracetamol,Mild,Adult,Hyderabad,0,0
+SC_001,Fever,Ibuprofen,Mild,Adult,Hyderabad,0,0
+SC_002,Fever,Paracetamol,Mild,Child,Delhi,0,0
+SC_003,Typhoid,Ciprofloxacin,Moderate,Adult,Mumbai,0,0
+SC_003,Typhoid,Azithromycin,Moderate,Adult,Mumbai,0,0
+SC_004,UTI,Ciprofloxacin,Moderate,Female,Bangalore,0,0
+SC_004,UTI,Nitrofurantoin,Moderate,Female,Bangalore,0,0
+SC_005,Chest Infection,Amoxicillin,Moderate,Elderly,Chennai,0,0
+SC_005,Chest Infection,Azithromycin,Moderate,Elderly,Chennai,0,0
+SC_006,COPD,Salbutamol,Severe,Elderly,Delhi,0,0
+SC_006,COPD,Ipratropium,Severe,Elderly,Delhi,0,0
+SC_006,COPD,Prednisolone,Severe,Elderly,Delhi,0,0
+SC_007,Pneumonia,Amoxicillin,Severe,Adult,Mumbai,0,0
+SC_007,Pneumonia,Azithromycin,Severe,Adult,Mumbai,0,0
+SC_007,Pneumonia,Paracetamol,Severe,Adult,Mumbai,0,0
+SC_008,Type 2 Diabetes,Metformin,Chronic,Adult,Hyderabad,1,0
+SC_008,Type 2 Diabetes,Glimepiride,Chronic,Adult,Hyderabad,1,0
+SC_009,Type 1 Diabetes,Insulin,Severe,Adult,Bangalore,0,0
+SC_009,Type 1 Diabetes,Metformin,Severe,Adult,Bangalore,0,0
+SC_010,Hypertension,Amlodipine,Chronic,Elderly,Chennai,1,0
+SC_010,Hypertension,Losartan,Chronic,Elderly,Chennai,1,0
+SC_011,Hypertension,Amlodipine,Severe,Elderly,Delhi,0,0
+SC_011,Hypertension,Metoprolol,Severe,Elderly,Delhi,0,0
+SC_011,Hypertension,Losartan,Severe,Elderly,Delhi,0,0
+SC_012,High Cholesterol,Atorvastatin,Chronic,Adult,Mumbai,1,0
+SC_013,Heart Disease,Aspirin,Severe,Elderly,Hyderabad,0,0
+SC_013,Heart Disease,Atorvastatin,Severe,Elderly,Hyderabad,0,0
+SC_013,Heart Disease,Amlodipine,Severe,Elderly,Hyderabad,0,0
+SC_014,Hypothyroidism,Levothyroxine,Chronic,Female,Bangalore,1,0
+SC_015,Acid Reflux/GERD,Pantoprazole,Mild,Adult,Chennai,0,0
+SC_015,Acid Reflux/GERD,Domperidone,Mild,Adult,Chennai,0,0
+SC_016,Peptic Ulcer,Omeprazole,Moderate,Adult,Delhi,0,0
+SC_016,Peptic Ulcer,Amoxicillin,Moderate,Adult,Delhi,0,0
+SC_016,Peptic Ulcer,Clarithromycin,Moderate,Adult,Delhi,0,0
+SC_017,Skin Allergy,Cetirizine,Mild,Adult,Mumbai,0,0
+SC_017,Skin Allergy,Prednisolone,Mild,Adult,Mumbai,0,0
+SC_018,Dengue,Paracetamol,Moderate,Adult,Hyderabad,0,0
+SC_019,Malaria,Chloroquine,Severe,Adult,Mumbai,0,0
+SC_019,Malaria,Primaquine,Severe,Adult,Mumbai,0,0
+SC_020,Tuberculosis,Isoniazid,Severe,Adult,Delhi,0,0
+SC_020,Tuberculosis,Rifampicin,Severe,Adult,Delhi,0,0
+SC_020,Tuberculosis,Pyrazinamide,Severe,Adult,Delhi,0,0
+SC_021,Asthma,Salbutamol,Moderate,Child,Bangalore,0,0
+SC_021,Asthma,Budesonide,Moderate,Child,Bangalore,0,0
+SC_022,Migraine,Sumatriptan,Moderate,Adult,Chennai,0,0
+SC_022,Migraine,Ibuprofen,Moderate,Adult,Chennai,0,0
+SC_023,Depression,Sertraline,Moderate,Adult,Delhi,0,0
+SC_023,Depression,Clonazepam,Moderate,Adult,Delhi,0,0
+SC_024,Anxiety,Alprazolam,Mild,Adult,Mumbai,0,0
+SC_024,Anxiety,Escitalopram,Mild,Adult,Mumbai,0,0
+SC_025,Epilepsy,Valproate,Severe,Adult,Hyderabad,0,0
+SC_025,Epilepsy,Phenytoin,Severe,Adult,Hyderabad,0,0
+SC_026,Anemia,Ferrous Sulfate,Mild,Female,Bangalore,0,0
+SC_026,Anemia,Folic Acid,Mild,Female,Bangalore,0,0
+SC_027,Vitamin Deficiency,Vitamin D3,Mild,Elderly,Chennai,0,0
+SC_027,Vitamin Deficiency,Calcium Carbonate,Mild,Elderly,Chennai,0,0
+SC_028,Osteoporosis,Calcium Carbonate,Chronic,Elderly,Delhi,1,0
+SC_028,Osteoporosis,Alendronate,Chronic,Elderly,Delhi,1,0
+SC_029,Arthritis,Ibuprofen,Chronic,Elderly,Mumbai,1,0
+SC_029,Arthritis,Methotrexate,Chronic,Elderly,Mumbai,1,0
+SC_030,Gout,Allopurinol,Moderate,Male,Hyderabad,0,0
+SC_030,Gout,Colchicine,Moderate,Male,Hyderabad,0,0
+SC_031,Kidney Stones,Tamsulosin,Moderate,Adult,Bangalore,0,0
+SC_031,Kidney Stones,Ibuprofen,Moderate,Adult,Bangalore,0,0
+SC_032,Chronic Kidney Dis.,Losartan,Severe,Elderly,Chennai,0,0
+SC_032,Chronic Kidney Dis.,Furosemide,Severe,Elderly,Chennai,0,0
+SC_032,Chronic Kidney Dis.,Calcium Carbonate,Severe,Elderly,Chennai,0,0
+SC_033,Post-Op Recovery,Amoxicillin,Moderate,Adult,Delhi,0,0
+SC_033,Post-Op Recovery,Ibuprofen,Moderate,Adult,Delhi,0,0
+SC_033,Post-Op Recovery,Omeprazole,Moderate,Adult,Delhi,0,0
+SC_034,Dengue Prevention,Paracetamol,Mild,Child,Mumbai,0,0
+SC_034,Dengue Prevention,ORS,Mild,Child,Mumbai,0,0
+SC_035,Diarrhea,Metronidazole,Mild,Child,Hyderabad,0,0
+SC_035,Diarrhea,ORS,Mild,Child,Hyderabad,0,0
+SC_035,Diarrhea,Zinc,Mild,Child,Hyderabad,0,0
+SC_036,Jaundice,Ursodeoxycholic Acid,Moderate,Adult,Bangalore,0,0
+SC_036,Jaundice,Vitamin B Complex,Moderate,Adult,Bangalore,0,0
+SC_037,COVID-19,Paracetamol,Moderate,Adult,Chennai,0,0
+SC_037,COVID-19,Vitamin C,Moderate,Adult,Chennai,0,0
+SC_037,COVID-19,Azithromycin,Moderate,Adult,Chennai,0,0
+SC_038,HIV/ART,Tenofovir,Severe,Adult,Mumbai,0,0
+SC_038,HIV/ART,Lamivudine,Severe,Adult,Mumbai,0,0
+SC_038,HIV/ART,Efavirenz,Severe,Adult,Mumbai,0,0
+SC_039,Cancer Pain,Morphine,Severe,Elderly,Hyderabad,0,0
+SC_039,Cancer Pain,Paracetamol,Severe,Elderly,Hyderabad,0,0
+SC_039,Cancer Pain,Ondansetron,Severe,Elderly,Hyderabad,0,0
+SC_040,Chemo Side Effects,Ondansetron,Severe,Adult,Delhi,0,0
+SC_040,Chemo Side Effects,Dexamethasone,Severe,Adult,Delhi,0,0
+SC_040,Chemo Side Effects,Omeprazole,Severe,Adult,Delhi,0,0
+SC_041,Pregnancy,Folic Acid,Prophyl,Female,Bangalore,1,0
+SC_041,Pregnancy,Iron,Prophyl,Female,Bangalore,1,0
+SC_041,Pregnancy,Calcium,Prophyl,Female,Bangalore,1,0
+SC_042,Pre-Eclampsia,Methyldopa,Severe,Female,Chennai,0,0
+SC_042,Pre-Eclampsia,Aspirin,Severe,Female,Chennai,0,0
+SC_042,Pre-Eclampsia,Calcium,Severe,Female,Chennai,0,0
+SC_043,Neonatal Jaundice,Phenobarbitone,Severe,Infant,Hyderabad,0,0
+SC_044,Child Fever + Cough,Paracetamol,Mild,Child,Delhi,0,0
+SC_044,Child Fever + Cough,Amoxicillin,Mild,Child,Delhi,0,0
+SC_044,Child Fever + Cough,Salbutamol,Mild,Child,Delhi,0,0
+SC_045,Ear Infection,Amoxicillin,Mild,Child,Mumbai,0,0
+SC_045,Ear Infection,Ciprofloxacin Drops,Mild,Child,Mumbai,0,0
+SC_046,Eye Infection,Ciprofloxacin Eye Drops,Mild,Adult,Bangalore,0,0
+SC_046,Eye Infection,Chloramphenicol,Mild,Adult,Bangalore,0,0
+SC_047,Dental Pain,Ibuprofen,Mild,Adult,Chennai,0,0
+SC_047,Dental Pain,Amoxicillin,Mild,Adult,Chennai,0,0
+SC_047,Dental Pain,Metronidazole,Mild,Adult,Chennai,0,0
+SC_048,Snake Bite,Anti-Snake Venom,Emergency,Adult,Hyderabad,0,1
+SC_048,Snake Bite,Diazepam,Emergency,Adult,Hyderabad,0,1
+SC_049,Poisoning/OD,Activated Charcoal,Emergency,Adult,Mumbai,0,1
+SC_049,Poisoning/OD,Atropine,Emergency,Adult,Mumbai,0,1
+SC_050,Sepsis,Ceftriaxone,Emergency,Adult,Delhi,0,1
+SC_050,Sepsis,Metronidazole,Emergency,Adult,Delhi,0,1
+SC_050,Sepsis,Norepinephrine,Emergency,Adult,Delhi,0,1
